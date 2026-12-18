@@ -1,0 +1,1 @@
+import{s}from"./index-3vvIx_Yb.js";import{a as c,h as r,m}from"./backend-C3PH2yn9.js";function u(){const{p:t,c:o}=r();return t.kind!=="member"?null:m(t,o)}function l(t){const o=()=>{const{c:n}=r();window.__psDemoGeo=n.country?{country:n.country,state:n.state??"All",city:"All"}:void 0;const e=u();s(e?.token??null),t(e)};return o(),c(o)}export{l as attach,u as demoMember};
